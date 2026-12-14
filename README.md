@@ -18,6 +18,11 @@ I'm a **1st Year Computer Science student** at **IIT Delhi – Abu Dhabi**, pass
 ![C](https://img.shields.io/badge/c-blue?style=for-the-badge&logo=c&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![claude](https://img.shields.io/badge/claude-orange?style=for-the-badge&logo=claude&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-yellow?style=for-the-badge&logo=HTML&logoColor=black)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=CSS&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-blue?style=for-the-badge&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-blue?style=for-the-badge&logoColor=white)
+
 </div>
 
 ## 🎯 Interests
@@ -25,7 +30,7 @@ I'm a **1st Year Computer Science student** at **IIT Delhi – Abu Dhabi**, pass
 - 📈 **Quantitative Finance**
 - 💻 **Competitive Programming**
 - 🏸 **Badminton** — University team
-- Σ **Mathematics**
+- Σ **Mathematics** - Member of the club
 
 ---
 
