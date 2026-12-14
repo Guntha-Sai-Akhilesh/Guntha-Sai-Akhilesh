@@ -13,6 +13,7 @@ I'm a **1st Year Computer Science student** at **IIT Delhi – Abu Dhabi**, pass
 ## 🛠️ Tech Stack
 
 <div align="center">
+  
 ![HTML](https://img.shields.io/badge/HTML-yellow?style=for-the-badge&logo=HTML&logoColor=black)
 ![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=CSS&logoColor=white)
 ![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python&logoColor=yellow)
